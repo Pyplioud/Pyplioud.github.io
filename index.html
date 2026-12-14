@@ -105,7 +105,7 @@
             color: #ffffff;
         }
 
-        /* Subtítulo */
+        /* Subtítulo azul em uma única linha */
         .subtitle {
             color: #38bdf8;
             font-size: clamp(0.62rem, 2.4vw, 0.82rem);
@@ -129,33 +129,30 @@
             gap: 12px;
         }
 
-        /* Botões: inversão instantânea de cores */
+        /* Botões com hover dourado discreto */
         .btn {
             display: flex;
             align-items: center;
             justify-content: center;
-
-            background: transparent;
-            color: #fbbf24;
-
+            background: rgba(255, 255, 255, 0.07);
+            color: #f8fafc;
             text-decoration: none;
             padding: 14px 20px;
             border-radius: 14px;
             font-size: 0.95rem;
             font-weight: 500;
-
-            border: 1px solid rgba(251, 191, 36, 0.65);
+            border: 1px solid rgba(255, 255, 255, 0.1);
             cursor: pointer;
         }
 
-        /* Inversão ao passar o mouse */
+        /* Destaque dourado instantâneo */
         .btn:hover {
-            background: #fbbf24;
-            color: #090d16;
-            border-color: #fbbf24;
+            background: rgba(251, 191, 36, 0.16);
+            border-color: rgba(251, 191, 36, 0.5);
+            color: #ffffff;
         }
 
-        /* Estado de cópia do e-mail */
+        /* Estado quando o e-mail é copiado */
         .btn.copied {
             background: rgba(34, 197, 94, 0.2);
             border-color: #22c55e;
