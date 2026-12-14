@@ -1,14 +1,16 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Andrei Ryuji Ito Marca | Meteorology & Space Weather</title>
-    
+
     <!-- Fonte Sora -->
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
         * {
@@ -49,7 +51,7 @@
             z-index: -1;
         }
 
-        /* Cartão com Outline Azul Ciano */
+        /* Cartão com borda discreta */
         .card {
             background: rgba(15, 23, 42, 0.60);
             backdrop-filter: blur(18px);
@@ -59,8 +61,8 @@
             padding: 40px 32px 30px;
             border-radius: 28px;
             text-align: center;
-            border: 1px solid rgba(56, 189, 248, 0.35);
-            box-shadow: 
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow:
                 0 25px 50px -12px rgba(0, 0, 0, 0.65),
                 inset 0 1px 0 rgba(255, 255, 255, 0.15);
         }
@@ -154,35 +156,47 @@
         }
     </style>
 </head>
+
 <body>
 
     <video autoplay muted loop playsinline preload="auto" id="bg-video">
         <source src="./background.mp4" type="video/mp4">
     </video>
+
     <div class="overlay"></div>
 
     <main class="card">
+
         <div class="avatar-wrapper">
             <img src="./profile.jpg" alt="Andrei Ryuji Ito Marca" class="avatar">
         </div>
-        
+
         <h1>Andrei Ryuji Ito Marca</h1>
-        <p class="subtitle">Meteorology • Space Weather • Machine Learning</p>
-        
+
+        <p class="subtitle">
+            Meteorology • Space Weather • Machine Learning
+        </p>
+
         <p class="bio">
             Hi there, I'm Andrei! A huge Meteorology, Space Weather and ML lover! Here you can find more about me and the projects I'm working on.
         </p>
 
         <div class="links">
+
             <a href="https://github.com/Pyplioud" target="_blank" class="btn">My GitHub</a>
+
             <a href="https://www.linkedin.com/in/andrei-ryuji-ito-marca-51b975381/" target="_blank" class="btn">LinkedIn</a>
+
             <a href="https://github.com/Pyplioud/UR-Solar-Deep-Learning" target="_blank" class="btn">Current Project</a>
+
             <button type="button" id="copy-email-btn" class="btn">Contact me!</button>
+
         </div>
 
         <footer>
             Atmos & Space Weather • GitHub Pages
         </footer>
+
     </main>
 
     <script>
