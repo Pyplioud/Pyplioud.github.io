@@ -117,7 +117,7 @@
             gap: 12px;
         }
 
-        /* Botões com Hover Dourado */
+        /* Botões estáticos, sem animação de hover */
         .btn {
             display: flex;
             align-items: center;
@@ -131,15 +131,6 @@
             font-weight: 500;
             border: 1px solid rgba(255, 255, 255, 0.1);
             cursor: pointer;
-            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        .btn:hover {
-            background: rgba(251, 191, 36, 0.16);
-            border-color: rgba(251, 191, 36, 0.65);
-            color: #ffffff;
-            transform: translateY(-2px);
-            box-shadow: 0 10px 20px -8px rgba(251, 191, 36, 0.35);
         }
 
         /* Estado quando o e-mail é copiado */
@@ -168,7 +159,7 @@
     <main class="card">
 
         <div class="avatar-wrapper">
-            <img src="./profile.jpg" alt="Andrei Ryuji Ito Marca" class="avatar">
+            <img src="./profile2.jpg" alt="Andrei Ryuji Ito Marca" class="avatar">
         </div>
 
         <h1>Andrei Ryuji Ito Marca</h1>
@@ -183,11 +174,11 @@
 
         <div class="links">
 
-            <a href="https://github.com/Pyplioud" target="_blank" class="btn">My GitHub</a>
+            <a href="https://github.com/Pyplioud" target="_blank" rel="noopener noreferrer" class="btn">My GitHub</a>
 
-            <a href="https://www.linkedin.com/in/andrei-ryuji-ito-marca-51b975381/" target="_blank" class="btn">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/andrei-ryuji-ito-marca-51b975381/" target="_blank" rel="noopener noreferrer" class="btn">LinkedIn</a>
 
-            <a href="https://github.com/Pyplioud/UR-Solar-Deep-Learning" target="_blank" class="btn">Current Project</a>
+            <a href="https://github.com/Pyplioud/UR-Solar-Deep-Learning" target="_blank" rel="noopener noreferrer" class="btn">Current Project</a>
 
             <button type="button" id="copy-email-btn" class="btn">Contact me!</button>
 
